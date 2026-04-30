@@ -108,7 +108,7 @@ Data Visualization Techniques
 
 Motorola-Sales-Dashboard/
 │
-├── Dashboard.pbix
+├── first work.pbix
 ├── dataset.csv
 └── README.md
 
